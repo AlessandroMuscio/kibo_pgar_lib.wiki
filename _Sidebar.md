@@ -6,3 +6,5 @@
     * [[AnsiFontDecorations and Weights|ansi_colors#ansifontdecorations-and-ansifontweights]]
     * [[Resetting|ansi_colors#resetting]]
     * [[Examples|ansi_colors#usage]]
+  * [[file_service|file_service#the-file_service-submodule]]
+    * [[Examples|file_service#usage]]
