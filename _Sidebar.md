@@ -8,3 +8,5 @@
     * [[Examples|ansi_colors#usage]]
   * [[file_service|file_service#the-file_service-submodule]]
     * [[Examples|file_service#usage]]
+  * [[input_data|input_data#the-input_data-submodule]]
+    * [[Examples|input_data#usage]]
